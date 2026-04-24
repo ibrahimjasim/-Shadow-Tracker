@@ -5,6 +5,7 @@
 //  Created by Ibrahim Jasim Alsalih on 2026-04-24.
 //
 
+import SwiftData
 import SwiftUI
 
 @main
@@ -13,5 +14,6 @@ struct _Shadow_TrackerApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: DropZone.self)
     }
 }
